@@ -1,0 +1,12 @@
+# Example configuration only. Never commit real identifiers.
+scope_slots: [machine, egress, target, window]
+required_slots: [machine, egress, target, window]
+
+example_values:
+  machine: example-vm
+  egress: example-egress
+  target: example-target
+  window: 2026-12-01..2026-12-07
+
+# Real machine names, egress routes, targets, accounts and credentials
+# must never be committed.
